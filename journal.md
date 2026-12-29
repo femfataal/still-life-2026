@@ -12,6 +12,8 @@ I am happy that I'm still decent at 2 point pespectives. Im excited to be painti
 
 Im still not sure if I want to keep the colours of the original or do something with it. 
 
+update: okay I think the sketch is as good as done now. Im going to take a break. Maybe I'll even start painting today??
+
 
 **6-12-2026**
 
